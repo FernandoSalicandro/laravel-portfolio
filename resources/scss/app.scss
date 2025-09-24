@@ -1,0 +1,24 @@
+@import '~bootstrap/scss/bootstrap';
+
+
+:root {
+    --header-height: 80px;
+}
+header {
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+    background-color: lightblue;
+    color: rgb(61, 61, 61);
+}
+
+.page-container {
+    margin-top: calc(var(--header-height) + 50px);
+}
+
+
+
+
+
